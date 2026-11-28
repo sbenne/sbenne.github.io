@@ -1,398 +1,121 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <title>CV Sylvain BENNE - Développeur Web</title>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: 'Inter', sans-serif;
-            color: #2d3748;
-            background-color: #f7fafc;
-            line-height: 1.5;
-            padding: 40px 0;
-        }
-
-        .cv-container {
-            max-width: 900px;
-            margin: 0 auto;
-            background: #ffffff;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-            border-top: 6px solid #2b6cb0;
-            display: grid;
-            grid-template-columns: 280px 1fr;
-        }
-
-        /* Barre latérale gauche */
-        .sidebar {
-            background-color: #f8fafc;
-            border-right: 1px solid #e2e8f0;
-            padding: 40px 25px;
-        }
-
-        .profile-name {
-            font-size: 22px;
-            font-weight: 700;
-            color: #1a365d;
-            line-height: 1.2;
-            margin-bottom: 5px;
-        }
-
-        .profile-title {
-            font-size: 14px;
-            color: #4a5568;
-            font-weight: 500;
-            margin-bottom: 30px;
-        }
-
-        .sidebar-section {
-            margin-bottom: 30px;
-        }
-
-        .sidebar-title {
-            font-size: 12px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            color: #2b6cb0;
-            margin-bottom: 12px;
-            border-bottom: 1px solid #e2e8f0;
-            padding-bottom: 5px;
-        }
-
-        .info-list {
-            list-style: none;
-            font-size: 13px;
-        }
-
-        .info-list li {
-            margin-bottom: 10px;
-            word-break: break-all;
-        }
-
-        .info-list strong {
-            color: #4a5568;
-            display: block;
-            font-size: 11px;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-
-        .skill-tag {
-            display: inline-block;
-            background: #edf2f7;
-            color: #2d3748;
-            padding: 4px 8px;
-            border-radius: 4px;
-            font-size: 12px;
-            margin: 0 4px 6px 0;
-            font-weight: 500;
-        }
-
-        /* Contenu principal droit */
-        .main-content {
-            padding: 40px 35px;
-        }
-
-        .summary {
-            font-size: 14px;
-            color: #4a5568;
-            margin-bottom: 35px;
-            text-align: justify;
-        }
-
-        .section-title {
-            font-size: 16px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            color: #1a365d;
-            margin-bottom: 20px;
-            border-bottom: 2px solid #edf2f7;
-            padding-bottom: 6px;
-        }
-
-        .timeline-item {
-            margin-bottom: 25px;
-            position: relative;
-        }
-
-        .job-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            margin-bottom: 6px;
-        }
-
-        .job-title {
-            font-size: 15px;
-            font-weight: 600;
-            color: #2d3748;
-        }
-
-        .job-company {
-            font-size: 13px;
-            color: #2b6cb0;
-            font-weight: 500;
-        }
-
-        .job-date {
-            font-size: 12px;
-            color: #718096;
-            white-space: nowrap;
-        }
-
-        .job-desc {
-            font-size: 13px;
-            color: #718096;
-            font-style: italic;
-            margin-bottom: 6px;
-        }
-
-        .job-details {
-            list-style-type: none;
-            padding-left: 0;
-        }
-
-        .job-details li {
-            font-size: 13px;
-            position: relative;
-            padding-left: 15px;
-            margin-bottom: 4px;
-            color: #4a5568;
-        }
-
-        .job-details li::before {
-            content: "•";
-            color: #2b6cb0;
-            position: absolute;
-            left: 0;
-            font-weight: bold;
-        }
-
-        .education-item {
-            margin-bottom: 15px;
-        }
-
-        /* Stratégie d'impression pour un rendu PDF propre */
-        @media print {
-            body {
-                background-color: #ffffff;
-                padding: 0;
-            }
-            .cv-container {
-                box-shadow: none;
-                border-top: none;
-                grid-template-columns: 250px 1fr;
-            }
-            .sidebar {
-                background-color: #f8fafc !important;
-                -webkit-print-color-adjust: exact;
-                print-color-adjust: exact;
-            }
-            .skill-tag {
-                background: #edf2f7 !important;
-                -webkit-print-color-adjust: exact;
-                print-color-adjust: exact;
-            }
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Sylvain BENNE — Développeur web PHP / Symfony</title>
+  <meta name="description" content="Portfolio de Sylvain BENNE, développeur web PHP et Symfony : applications métier, intégration API, data, SEO et projets personnels.">
+  <link rel="canonical" href="https://sbenne.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Sylvain BENNE — Développeur web PHP / Symfony">
+  <meta property="og:description" content="Développement web, applications métier, API, data et projets personnels.">
+  <meta property="og:url" content="https://sbenne.github.io/">
+  <meta name="twitter:card" content="summary">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sylvain BENNE",
+    "jobTitle": "Développeur web PHP / Symfony",
+    "url": "https://sbenne.github.io/",
+    "sameAs": ["https://github.com/sbenne"]
+  }
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#accueil" aria-label="Accueil, Sylvain BENNE"><span class="brand-mark">SB</span><span>sbenne<span class="brand-dot">.</span></span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+        <a href="#profil">Profil</a>
+        <a href="#competences">Compétences</a>
+        <a href="#parcours">Parcours</a>
+        <a href="audio/helico-loop.html">Audio Lab <span class="nav-new">NEW</span></a>
+        <a class="nav-contact" href="mailto:allinonefrance@gmail.com">Me contacter <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
 
-<div class="cv-container">
-    <aside class="sidebar">
-        <div class="profile-name">Sylvain BENNE</div>
-        <div class="profile-title">Développeur Web (10+ ans)</div>
-
-        <div class="sidebar-section">
-            <div class="sidebar-title">Contact</div>
-            <ul class="info-list">
-                <li><strong>Email</strong>allinonefrance@gmail.com</li>
-                <li><strong>Téléphone</strong>06 84 00 82 41</li>
-                <li><strong>Localisation</strong>Taverny (95150)</li>
-                <li><strong>Dispo</strong>Télétravail ou présentiel</li>
-            </ul>
+  <main id="contenu">
+    <section class="hero section-shell" id="accueil">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Développeur web · PHP / Symfony</p>
+          <h1>Je conçois des applications web <span>utiles, robustes et évolutives.</span></h1>
+          <p class="hero-lead">Développeur web polyvalent avec plus de 10 ans d’expérience, du développement back-end à l’infrastructure, en passant par la data et le référencement naturel.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#parcours">Découvrir mon parcours <span aria-hidden="true">↓</span></a>
+            <a class="button button-quiet" href="https://github.com/sbenne" target="_blank" rel="noopener noreferrer">Voir mon GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-facts"><span>PHP · Symfony</span><i></i><span>API & intégrations</span><i></i><span>Linux & cloud</span></div>
         </div>
+        <aside class="hero-card" aria-label="Présentation">
+          <div class="hero-card-top"><span>PROFIL</span><span class="card-index">01 / 04</span></div>
+          <div class="monogram">SB<span>.</span></div>
+          <h2>Sylvain BENNE</h2>
+          <p>Développeur Web</p>
+          <div class="hero-card-line"></div>
+          <div class="card-meta"><span>Localisation</span><strong>Taverny, France</strong></div>
+          <div class="card-meta"><span>Expérience</span><strong>10+ ans</strong></div>
+          <div class="card-meta"><span>Environnement</span><strong>Web · Data · Cloud</strong></div>
+          <a class="card-link" href="mailto:allinonefrance@gmail.com">Entrer en contact <span>↗</span></a>
+        </aside>
+      </div>
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+    </section>
 
-        <div class="sidebar-section">
-            <div class="sidebar-title">Réseaux</div>
-            <ul class="info-list">
-                <li><strong>LinkedIn</strong>@sylvain-benne-symfony</li>
-                <li><strong>GitHub / Twitter</strong>@sbenne</li>
-            </ul>
+    <section class="section section-light" id="profil">
+      <div class="container split-section">
+        <div><p class="eyebrow">01 — À propos</p><h2 class="section-heading">Technique et <span>adaptabilité.</span></h2></div>
+        <div class="section-prose">
+          <p>De la conception d'applications métiers (Symfony, ElasticSearch, JavaScript) à la gestion d'infrastructures cloud (AWS), en passant par l'intégration e-commerce (Prestashop), j’allie rigueur technique et adaptabilité pour répondre à des besoins variés, du MVP au projet complexe.</p>
+          <p>Autonome, rigoureux et réactif, j’accorde une attention particulière à la qualité du code, à la compréhension du besoin et à la fiabilité des solutions livrées.</p>
+          <div class="profile-links"><a href="mailto:allinonefrance@gmail.com">allinonefrance@gmail.com ↗</a><a href="https://github.com/sbenne" target="_blank" rel="noopener noreferrer">github.com/sbenne ↗</a></div>
         </div>
+      </div>
+    </section>
 
-        <div class="sidebar-section">
-            <div class="sidebar-title">Langues</div>
-            <ul class="info-list">
-                <li>Français : Courant</li>
-                <li>Anglais : Intermédiaire</li>
-            </ul>
+    <section class="section section-muted" id="competences">
+      <div class="container">
+        <div class="section-intro"><div><p class="eyebrow">02 — Savoir-faire</p><h2 class="section-heading">Compétences <span>techniques.</span></h2></div><p>Une vision transversale du produit web : conception, développement, données, déploiement et optimisation.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-number">01</div><h3>Développement web</h3><p>Applications métier, interfaces et intégrations.</p><div class="tags"><span>PHP</span><span>Symfony</span><span>MySQL</span><span>JavaScript</span><span>React</span><span>Twig</span><span>Bootstrap</span><span>Tailwind</span><span>REST API</span><span>Git</span><span>PHPUnit</span></div></article>
+          <article class="skill-card"><div class="skill-number">02</div><h3>Architecture & infrastructure</h3><p>Environnements Linux, automatisation et cloud.</p><div class="tags"><span>Debian / Ubuntu</span><span>AWS EC2</span><span>S3</span><span>Lambda</span><span>Python</span><span>Scrapy</span><span>Java</span><span>BASH</span><span>Vagrant</span><span>Nginx</span></div></article>
+          <article class="skill-card"><div class="skill-number">03</div><h3>Data, SEO & e-commerce</h3><p>Collecte, indexation et visibilité des contenus.</p><div class="tags"><span>ElasticSearch</span><span>Prestashop</span><span>SEO technique</span><span>Microdata</span><span>W3C</span><span>WAVE</span><span>Automatisation</span></div></article>
+          <article class="skill-card"><div class="skill-number">04</div><h3>Outils & méthodes</h3><p>Organisation du travail et qualité de livraison.</p><div class="tags"><span>PhpStorm</span><span>PyCharm</span><span>VIM</span><span>GIMP</span><span>Git</span><span>Agile / Scrum</span><span>Priorisation</span></div></article>
         </div>
+      </div>
+    </section>
 
-        <div class="sidebar-section">
-            <div class="sidebar-title">Atouts</div>
-            <ul class="info-list" style="color: #4a5568; font-size: 13px;">
-                <li style="margin-bottom: 6px;">• Autonomie & curiosité</li>
-                <li style="margin-bottom: 6px;">• Gestion des priorités (Agile/Scrum)</li>
-                <li style="margin-bottom: 6px;">• Résilience au stress & réactivité</li>
-                <li style="margin-bottom: 6px;">• Force de proposition</li>
-            </ul>
+    <section class="section section-light" id="parcours">
+      <div class="container">
+        <div class="section-intro"><div><p class="eyebrow">03 — Expérience</p><h2 class="section-heading">Mon <span>parcours.</span></h2></div><p>Des projets variés, avec une implication aussi bien technique que fonctionnelle.</p></div>
+        <div class="timeline">
+          <article class="timeline-item"><div class="timeline-date">Depuis 2019</div><div class="timeline-content"><div class="timeline-heading"><h3>Fondateur / Développeur Full Stack</h3><span>Projet personnel</span></div><p class="project-name">Detective Culinaire — Plateforme d'exploitation de données culinaires</p><ul><li>Développement Full Stack sous Symfony, PHP, JavaScript et MySQL.</li><li>Conception de moteurs de recherche, de catégorisation et d'indexation de contenus culinaires via IA.</li><li>Pipelines d'automatisation pour la collecte, la normalisation et l'enrichissement de données.</li><li>Optimisation SEO à grande échelle et administration de l'infrastructure Linux.</li></ul><a class="text-link" href="https://detective-culinaire.com/" target="_blank" rel="noopener noreferrer">Voir le projet ↗</a></div></article>
+          <article class="timeline-item"><div class="timeline-date">Mai 2016 — Avr. 2019</div><div class="timeline-content"><div class="timeline-heading"><h3>Développeur Web / AdminSys / Scraping</h3><span>Retail Explorer / Data Solution</span></div><p class="project-name">Paris / Aix-en-Provence</p><ul><li>Évolution d'un rôle Front/Back vers la gestion complète du scraping de données (Java puis Python/Scrapy).</li><li>Développement de tableaux de bord et outils de visualisation (Symfony, jQuery, ElasticSearch).</li><li>Gestion de l'infrastructure cloud AWS (EC2, S3, Lambda), serveurs dédiés et VPS Linux.</li><li>Revues de code via Git et tests unitaires PHPUnit.</li></ul></div></article>
+          <article class="timeline-item"><div class="timeline-date">Mars 2011 — Janv. 2015</div><div class="timeline-content"><div class="timeline-heading"><h3>Consultant / Développeur Web & SEO</h3><span>epaviste.fr</span></div><p class="project-name">La Garenne-Colombes</p><ul><li>Création complète du site avec optimisation SEO, microdata et temps de chargement.</li><li>Intégration d'ElasticSearch pour la suggestion dynamique de villes et les zones d'intervention.</li><li>Maintenance d'une infrastructure Debian (Nginx, MariaDB, SSL).</li></ul><a class="text-link" href="https://www.epaviste.fr/" target="_blank" rel="noopener noreferrer">Voir le site ↗</a></div></article>
+          <article class="timeline-item"><div class="timeline-date">Sept. 2012 — Oct. 2013</div><div class="timeline-content"><div class="timeline-heading"><h3>Développeur / Intégrateur Web — Freelance</h3><span>BD Multimédia</span></div><p class="project-name">starpass.fr · Paris</p><ul><li>Intégration de solutions de micro-paiement par SMS (API Dineromail, High Connexion).</li><li>Interface interactive de démonstration en JavaScript natif / jQuery et internationalisation.</li></ul></div></article>
+          <article class="timeline-item"><div class="timeline-date">2007 — 2012</div><div class="timeline-content"><div class="timeline-heading"><h3>Missions d'intégration & e-commerce</h3><span>Prestashop / Web</span></div><ul><li><strong>thuy-avn.com (2011–2012) :</strong> boutique Prestashop, intégration de maquettes, paiements 3D Secure / PayPal et serveur Debian/Nginx.</li><li><strong>visiofast.com (2011–2012) :</strong> déploiement Prestashop, serveur Apache2/SSL et formation technique.</li><li><strong>Confidentielles.com (2008–2009) :</strong> intégration graphique phpBB, standards W3C/SEO et optimisation publicitaire.</li><li><strong>Capgemini / ESSEC (2007) :</strong> support d'intégration JavaScript cross-browser et site de rencontre par agenda partagé.</li></ul></div></article>
         </div>
+      </div>
+    </section>
 
-        <div class="sidebar-section">
-            <div class="sidebar-title">Outils & IDE</div>
-            <div class="skill-tag">PhpStorm</div>
-            <div class="skill-tag">PyCharm</div>
-            <div class="skill-tag">VIM</div>
-            <div class="skill-tag">GIMP</div>
-        </div>
-    </aside>
+    <section class="section education-section">
+      <div class="container education-row"><div><p class="eyebrow">04 — Formation</p><h2 class="section-heading">Diplômes & <span>formations.</span></h2></div><div class="education-detail"><h3>BAC STI Électronique</h3><p>Lycée St Étienne — Cesson-Sévigné · 2005–2006</p><p>Mention Assez Bien. Programmation Assembleur/APIC, création de circuit imprimé.</p></div></div>
+    </section>
 
-    <main class="main-content">
-        <div class="summary">
-            De la conception d'applications métiers (Symfony/ElasticSearch/JavaScript) à la gestion d'infrastructures cloud (AWS), en passant par l'intégration e-commerce (Prestashop), j'allie rigueur technique et adaptabilité acquises à travers mon parcours d'autodidacte pour répondre à des besoins variés, du MVP au projet complexe.
-        </div>
+    <section class="audio-cta"><div class="container audio-cta-inner"><div><p class="eyebrow">Expérimentation · GameDev</p><h2>Audio Lab<span>.</span></h2><p>Une petite expérience de sound design : synthèse d'une boucle grave d'hélicoptère militaire, étouffée et prête à être testée.</p></div><a class="button button-light" href="audio/helico-loop.html">Découvrir la démo <span>↗</span></a></div></section>
+  </main>
 
-        <section style="margin-bottom: 35px;">
-            <div class="section-title">Compétences Techniques</div>
-            <div style="margin-bottom: 12px;">
-                <span style="font-size: 13px; font-weight: 600; color: #1a365d; display: block; margin-bottom: 4px;">Développement Web</span>
-                <div class="skill-tag">PHP</div>
-                <div class="skill-tag">Symfony</div>
-                <div class="skill-tag">MySQL</div>
-                <div class="skill-tag">JavaScript (Natif / jQuery / React)</div>
-                <div class="skill-tag">Twig</div>
-                <div class="skill-tag">Bootstrap</div>
-                <div class="skill-tag">Tailwind</div>
-                <div class="skill-tag">XDebug</div>
-                <div class="skill-tag">GIT</div>
-                <div class="skill-tag">NPM / Yarn</div>
-            </div>
-            <div style="margin-bottom: 12px;">
-                <span style="font-size: 13px; font-weight: 600; color: #1a365d; display: block; margin-bottom: 4px;">Architecture, Cloud & Scraping</span>
-                <div class="skill-tag">Linux (Debian / Ubuntu)</div>
-                <div class="skill-tag">AWS (EC2, S3, Lambda)</div>
-                <div class="skill-tag">Python (Scrapy)</div>
-                <div class="skill-tag">Java</div>
-                <div class="skill-tag">Vagrant</div>
-                <div class="skill-tag">BASH</div>
-            </div>
-            <div>
-                <span style="font-size: 13px; font-weight: 600; color: #1a365d; display: block; margin-bottom: 4px;">SEO & E-Commerce</span>
-                <div class="skill-tag">ElasticSearch</div>
-                <div class="skill-tag">Prestashop</div>
-                <div class="skill-tag">Microdata</div>
-                <div class="skill-tag">Standards W3C</div>
-                <div class="skill-tag">WAVE</div>
-            </div>
-        </section>
-
-        <section>
-            <div class="section-title">Expériences Professionnelles</div>
-
-            <div class="timeline-item">
-                <div class="job-header">
-                    <div>
-                        <span class="job-title">Fondateur / Développeur Full Stack</span> 
-                        <span class="job-company">- Projet personnel</span>
-                    </div>
-                    <div class="job-date">Depuis 2019</div>
-                </div>
-                <div class="job-desc">Detective Culinaire — Plateforme d'exploitation de données culinaires</div>
-                <ul class="job-details">
-                    <li>Développement Full Stack sous Symfony, PHP, JavaScript et MySQL.</li>
-                    <li>Conception de moteurs de recherche, de catégorisation et d'indexation de contenus culinaires via IA.</li>
-                    <li>Mise en place de pipelines d'automatisation pour la collecte, la normalisation et l'enrichissement de données.</li>
-                    <li>Optimisation SEO à grande échelle et génération de contenus orientés référencement naturel.</li>
-                    <li>Administration Linux, déploiement, supervision et maintenance de l'infrastructure serveur.</li>
-                </ul>
-            </div>
-
-            <div class="timeline-item">
-                <div class="job-header">
-                    <div>
-                        <span class="job-title">Développeur Web / AdminSys / Scraping</span> 
-                    </div>
-                    <div class="job-date">Mai 2016 – Avr. 2019</div>
-                </div>
-                <div class="job-desc">Retail Explorer / Data Solution (Paris / Aix-en-Provence)</div>
-                <ul class="job-details">
-                    <li>Évolution d'un rôle Front/Back vers la gestion complète du scraping de données (Java puis Python/Scrapy).</li>
-                    <li>Développement de tableaux de bord et outils de visualisation avancés (Symfony, jQuery, ElasticSearch).</li>
-                    <li>Gestion de l'infrastructure cloud sous AWS (EC2, S3, Lambda) et serveurs dédiés/VPS (Linux, BASH, Vagrant).</li>
-                    <li>Garant de la qualité du code : revues de code via GIT et tests unitaires (PHPUnit).</li>
-                </ul>
-            </div>
-
-            <div class="timeline-item">
-                <div class="job-header">
-                    <div>
-                        <span class="job-title">Consultant / Développeur Web & SEO</span> 
-                    </div>
-                    <div class="job-date">Mars 2011 – Janv. 2015</div>
-                </div>
-                <div class="job-desc">www.epaviste.fr (La Garenne-Colombes)</div>
-                <ul class="job-details">
-                    <li>Création complète du site web avec une forte optimisation SEO (microdata, temps de chargement).</li>
-                    <li>Intégration d'ElasticSearch pour la suggestion dynamique de villes et la gestion des zones d'interventions.</li>
-                    <li>Mise en place et maintenance d'une infrastructure serveur web sécurisée sous Debian (Nginx, MariaDB, SSL).</li>
-                </ul>
-            </div>
-
-            <div class="timeline-item">
-                <div class="job-header">
-                    <div>
-                        <span class="job-title">Développeur / Intégrateur Web (Freelance)</span> 
-                    </div>
-                    <div class="job-date">Sept. 2012 – Oct. 2013</div>
-                </div>
-                <div class="job-desc">BD Multimédia - www.starpass.fr (Paris)</div>
-                <ul class="job-details">
-                    <li>Intégration de solutions de micro-paiement en ligne par SMS (API Dineromail, High Connexion).</li>
-                    <li>Création de l'interface interactive de démonstration (JavaScript natif, jQuery) et internationalisation (getText).</li>
-                </ul>
-            </div>
-
-            <div class="timeline-item">
-                <div class="job-header">
-                    <div><span class="job-title">Missions d'Intégration & E-Commerce (Prestashop / Web)</span></div>
-                    <div class="job-date">2007 – 2012</div>
-                </div>
-                <ul class="job-details">
-                    <li><strong>www.thuy-avn.com (2011-2012) :</strong> Création complète d'une boutique Prestashop, intégration de maquettes, API de paiement (3D Secure, PayPal) et montage serveur Debian/Nginx.</li>
-                    <li><strong>www.visiofast.com (2011-2012) :</strong> Déploiement de boutique Prestashop, configuration de serveur Apache2/SSL et formation technique des équipes.</li>
-                    <li><strong>Confidentielles.com (2008-2009) :</strong> Intégration graphique sur forum phpBB, standardisation W3C/SEO et optimisation des espaces publicitaires.</li>
-                    <li><strong>Capgemini / ESSEC (2007) :</strong> Support d'intégration JavaScript cross-browser (Capgemini) et réalisation d'un site de rencontre par agenda partagé (ESSEC).</li>
-                </ul>
-            </div>
-        </section>
-
-        <section style="margin-top: 30px;">
-            <div class="section-title">Diplômes & Formations</div>
-            <div class="education-item">
-                <div class="job-header">
-                    <div>
-                        <span class="job-title">BAC STI Électronique</span>
-                        <span class="job-company">- Lycée St Étienne (Cesson-Sévigné)</span>
-                    </div>
-                    <div class="job-date">2005 – 2006</div>
-                </div>
-                <div style="font-size: 13px; color: #4a5568;">
-                    Mention Assez Bien. Programmation Assembleur/APIC, création de circuit imprimé.
-                </div>
-            </div>
-        </section>
-    </main>
-</div>
-
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="#accueil"><span class="brand-mark">SB</span><span>sbenne<span class="brand-dot">.</span></span></a><p>© <span id="year">2026</span> Sylvain BENNE · Conçu avec soin.</p><a href="#accueil">Retour en haut ↑</a></div></footer>
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Audio Lab — Boucle d'hélicoptère militaire | sbenne</title>
+<meta name="description" content="Écoutez et exportez une boucle de rotor d'hélicoptère militaire grave et étouffée, conçue pour le sound design et le GameDev.">
+<link rel="canonical" href="https://sbenne.github.io/audio/helico-loop.html">
+<meta property="og:title" content="Audio Lab — Hélicoptère militaire | sbenne">
+<meta property="og:description" content="Générateur audio Web pour une boucle de rotor grave et étouffée.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://sbenne.github.io/audio/helico-loop.html">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script src="../assets/js/helico-loop.js" defer></script>
+</head>
+<body class="audio-page">
+<a class="skip-link" href="#main">Aller au contenu</a>
+<header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="../index.html"><span class="brand-mark">SB</span>sbenne<span class="brand-dot">.</span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+<nav class="main-nav" id="main-nav" aria-label="Navigation principale"><a href="../index.html">Accueil</a><a href="../index.html#profil">Profil</a><a href="../index.html#competences">Compétences</a><a href="../index.html#parcours">Parcours</a><a href="helico-loop.html" aria-current="page">Audio Lab</a></nav>
+</div></header>
+<main id="main" class="container audio-main">
+<div class="audio-intro"><p class="eyebrow"><span class="status-dot"></span>Laboratoire audio · Web Audio API</p>
+<h1>Rotor militaire <span>étouffé.</span></h1>
+<p>Une texture grave, sourde et pulsée pour évoquer le passage lointain d'un hélicoptère militaire dans un environnement de jeu. Lancez la boucle, ajustez les paramètres et exportez un fichier WAV.</p></div>
+<div class="audio-layout">
+<section class="audio-panel" aria-labelledby="listen-title">
+<h2 id="listen-title">Écoute et réglages</h2><p>Le son est synthétisé en temps réel dans votre navigateur.</p>
+<div class="waveform" aria-hidden="true" id="waveform"></div>
+<div class="audio-controls"><button class="audio-btn" id="toggle" type="button">▶ Démarrer la boucle</button><button class="audio-btn secondary" id="record" type="button">↓ Exporter WAV (4 s)</button></div>
+<p class="audio-status" id="status" role="status" aria-live="polite">État : arrêté</p>
+<div class="control-row"><label for="cutoff">Filtre passe-bas <output id="cutoff-value">180 Hz</output></label><input id="cutoff" type="range" min="90" max="320" value="180" step="5"></div>
+<div class="control-row"><label for="rotor">Pulsation du rotor <output id="rotor-value">18 Hz</output></label><input id="rotor" type="range" min="14" max="24" value="18" step="1"></div>
+<div class="control-row"><label for="volume">Volume <output id="volume-value">60 %</output></label><input id="volume" type="range" min="0" max="100" value="60" step="1"></div>
+</section>
+<aside class="side-panel"><h2>Signature sonore</h2><p>Réglages de départ pour un son distant, lourd et peu brillant.</p>
+<ul class="param-list"><li><span>Oscillateur</span><strong>Dents de scie · 55 Hz</strong></li><li><span>Rotor / LFO</span><strong>18 Hz</strong></li><li><span>Filtre</span><strong>Passe-bas · 180 Hz</strong></li><li><span>Résonance</span><strong>Q = 0,8</strong></li><li><span>Export</span><strong>WAV · 4 secondes</strong></li></ul>
+<div class="integration-note">GameDev : attachez cette boucle à l'entité hélicoptère. Pilotez ensuite le volume, le filtre et le pitch selon la distance au joueur et le déplacement de l'appareil.</div>
+<a class="audio-back" href="../index.html">← Retour au portfolio</a>
+</aside></div></main>
+<footer class="site-footer"><div class="container footer-inner"><a class="brand" href="../index.html"><span class="brand-mark">SB</span>sbenne<span class="brand-dot">.</span></a><p>© <span id="year">2026</span> sbenne.github.io · Audio Lab</p><a href="../index.html">Portfolio</a></div></footer>
+<script src="../assets/js/main.js" defer></script>
+</body></html>
